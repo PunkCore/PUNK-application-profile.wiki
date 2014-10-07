@@ -38,68 +38,46 @@ Music Ontology (mo)
 ### Resource
 
 [Title](#title)  
-
 [Alternative title](#alternative-title)  
-
 [Date created](#date-created)  
-
-[Date issued](#date-issued)
-
-[Date of copyright](#date-of-copyright)
-
-[Format](#format)
-
-[Size/duration](#size-or-duration)
-
-[Type](#type)
-
-[Language](#language)
-
-[Description](#description)
-
-[Contents](#contents)
-
-[Scene](#scene)
-
-[Identifier](#identifier)
-
-[Genre](#genre)
-
-[Subject](#subject)
-
-[Citations or references](#citations-or-references)
-
-[Source](#source)
-
-[Owner](#owner)
-
+[Date issued](#date-issued)  
+[Date of copyright](#date-of-copyright)  
+[Format](#format)  
+[Size/duration](#size-or-duration)  
+[Type](#type)  
+[Language](#language)  
+[Description](#description)  
+[Contents](#contents)  
+[Scene](#scene)  
+[Identifier](#identifier)  
+[Genre](#genre)  
+[Subject](#subject)  
+[Citations or references](#citations-or-references)  
+[Source](#source)  
+[Owner](#owner)  
 [Rights](#rights)  
+
+***
 
 ### Agent
 
-[Group](#group)
-
-[Member](#member)
-
-[Name](#name)
-
-[Biographical or historical information](#biographical-or-historical-information)
-
-[Dates active](#dates-active)
-
-[Discography](#discography)
-
+[Group](#group)  
+[Member](#member)  
+[Name](#name)  
+[Biographical or historical information](#biographical-or-historical-information)  
+[Dates active](#dates-active)  
+[Discography](#discography)  
 [Bibliography](#bibliography)
+***
 
 ### Event
 
-[Event title](#event-title)
+[Event title](#event-title)  
+[Event place](#event-place)  
+[Event description](#event-description)  
+[Event time](#event-time)  
 
-[Event place](#event-place)
-
-[Event description](#event-description)
-
-[Event time](#event-time)
+***
 
 ### Resource
 
