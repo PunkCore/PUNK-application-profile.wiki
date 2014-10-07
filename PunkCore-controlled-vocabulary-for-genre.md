@@ -2,7 +2,7 @@ The following is the controlled vocabulary developed for the Genre attribute in 
 
 **Afropunk**
  
-    UF: _Afro-punk_
+    UF: *Afro-punk*
 
 **Alternative/Indie Rock**
 
