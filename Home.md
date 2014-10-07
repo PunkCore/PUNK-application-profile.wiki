@@ -15,7 +15,8 @@ PunkCore is not intended to fully describe musical works. Ontologies have alread
 
 ### Namespaces used, with prefixes
 
-Dublin Core metadata terms (dc)  http://dublincore.org/documents/dcmi-terms/
+Dublin Core metadata terms (dc)  
+http://dublincore.org/documents/dcmi-terms/
 
 LODE: an ontology for Linking Open Descriptions of Events (lode) – http://linkedevents.org/ontology/
 
