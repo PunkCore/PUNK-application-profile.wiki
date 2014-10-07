@@ -1,4 +1,4 @@
-The following is a useful list of sources for the Punk movement and culture, and were useful when constructing the initial list of controlled terms for the genre vocabulary.
+The following is a useful list of sources for the Punk movement and culture, and were especially helpful when constructing the initial list of controlled terms for the genre vocabulary.
 
 ### Bibliography
 
