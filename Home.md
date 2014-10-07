@@ -18,13 +18,18 @@ PunkCore is not intended to fully describe musical works. Ontologies have alread
 Dublin Core metadata terms (dc)  
 http://dublincore.org/documents/dcmi-terms/
 
-LODE: an ontology for Linking Open Descriptions of Events (lode) – http://linkedevents.org/ontology/
+LODE: an ontology for Linking Open Descriptions of Events (lode)  
+http://linkedevents.org/ontology/
 
-MODS: Metadata Object Description Schema (mods) – http://www.loc.gov/mods/
+MODS: Metadata Object Description Schema (mods)  
+http://www.loc.gov/mods/
 
-MARC relator terms (marcrel) – http://id.loc.gov/
+MARC relator terms (marcrel)  
+http://id.loc.gov/
 
-FOAF Vocabulary specification (foaf) - http://xmlns.com/foaf/spec/
+FOAF Vocabulary specification (foaf)  
+http://xmlns.com/foaf/spec/
 
-Music Ontology (mo) – http://purl.org/ontology/mo/
+Music Ontology (mo)  
+http://purl.org/ontology/mo/
 
