@@ -33,7 +33,7 @@ FOAF Vocabulary specification (foaf)
 Music Ontology (mo)  
 <http://purl.org/ontology/mo/>
 
-# Contents
+## Terms
 
 [Title](#title)
 
@@ -94,8 +94,6 @@ Music Ontology (mo)
 [Event description](#event-description)
 
 [Event time](#event-time)
-
-## Terms
 
 ### Resource
 
