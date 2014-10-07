@@ -317,6 +317,7 @@ Hardcore.                                     |
 | **Occurrence**          | Repeatable                             |
 <br />
 
+### Agent
 |   | **Group** |
 |------|---|
 | **Name of Term**        | foaf:group                                |
@@ -332,4 +333,84 @@ Hardcore.                                     |
 | **Type of term**        | Element           |
 | **Obligation**          | Required when applicable                                 |
 | **Occurrence**          | Repeatable                             |
+<br />
+
+|   | **Member** |
+|------|---|
+| **Name of Term**        | foaf:member                                 |
+| **Term URI**            | http://xmlns.com/foaf/spec/#term_member             |
+| **PunkCore Label**      | Member                                     |
+| **Defined by**          | http://xmlns.com/foaf/spec/ |
+| **Source Definition**   | Indicates a member of a group.       |
+| **PunkCore Definition** | Used to refine members of a band or other group.       |
+| **Type of term**        | Element                                    |
+| **Obligation**          | Required when applicable                                 |
+| **Occurrence**          | Repeatable                             |
+<br />
+
+|   | **Name** |
+|------|---|
+| **Name of Term**        | foaf:name                                 |
+| **Term URI**            | http://xmlns.com/foaf/spec/#term_member             |
+| **PunkCore Label**      | Name                                     |
+| **Defined by**          | http://xmlns.com/foaf/spec/ |
+| **Source Definition**   | A name for some thing.       |
+| **PunkCore Definition** | --       |
+| **Source comments** | While foaf:name does not explicitly represent name substructure (family vs given etc.) it does provide a basic level of interoperability.     |
+| **PunkCore comments** | --       |
+| **Type of term**        | Element                                    |
+| **Obligation**          | Required when applicable                                 |
+| **Occurrence**          | Repeatable                             |
+<br />
+
+|   | **Biographical/Historical information** |
+|------|---|
+| **Name of Term**        | dc:description                                 |
+| **Term URI**            | http://purl.org/dc/terms/description             |
+| **PunkCore Label**      | Biographical/Historical information              |
+| **Defined by**          | http://dublincore.org/documents/dcmi-terms |
+| **Source Definition**   | Description may include but is not limited to: an abstract, a table of contents, a graphical representation, or a free-text account of the resource.      |
+| **PunkCore Definition** | Used to provide biographical or historical information about an agent.       |
+| **Type of term**        | Element                   |
+| **Obligation**          | Optional          |
+| **Occurrence**          | Not repeatable       |
+<br />
+
+|   | **Dates active** |
+|------|---|
+| **Name of Term**        | dc:temporal                                 |
+| **Term URI**            | http://purl.org/dc/terms/temporal            |
+| **PunkCore Label**      | Dates active              |
+| **Defined by**          | http://dublincore.org/documents/dcmi-terms |
+| **Source Definition**   | Temporal characteristics of the resource.      |
+| **PunkCore Definition** | The period of time an agent was active.       |
+| **Type of term**        | Element                   |
+| **Obligation**          | Optional          |
+| **Occurrence**          | Not repeatable       |
+<br />
+
+|   | **Discography** |
+|------|---|
+| **Name of Term**        | mo:discography                                 |
+| **Term URI**            | http://purl.org/ontology/mo/discography            |
+| **PunkCore Label**      | Discography              |
+| **Defined by**          | http://purl.org/ontology/mo/ |
+| **Source Definition**   | Used to link an artist to an online discography of their musical works. The discography should provide a summary of each released musical work of the artist.     |
+| **PunkCore Definition** | --     |
+| **Type of term**        | Element       |
+| **Obligation**          | Optional          |
+| **Occurrence**          | Repeatable       |
+<br />
+
+|   | **Bibliography** |
+|------|---|
+| **Name of Term**        | dc:bibliographicCitation             |
+| **Term URI**            | http://purl.org/dc/terms/bibliographicCitation          |
+| **PunkCore Label**      | Bibliography              |
+| **Defined by**          | http://dublincore.org/documents/dcmi-terms |
+| **Source Definition**   | A bibliographic reference for the resource.     |
+| **PunkCore Definition** | Bibliography can be in the form of a list of resources, or a link to an external bibliography.   |
+| **Type of term**        | Element       |
+| **Obligation**          | Optional          |
+| **Occurrence**          | Repeatable       |
 <br />
