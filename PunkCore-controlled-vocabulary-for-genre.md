@@ -7,43 +7,82 @@ The following is the controlled vocabulary developed for the Genre attribute in 
 **Alternative/Indie Rock**
 
 **Anti-Racist Action** 
-UF: Anti-racist skins 
-**Cowpunk** 
+
+    UF: Anti-racist skins 
+**Cowpunk**
+ 
 **Crust Punk**
-UF: Gutter Punk
-UF: Crusties
+
+    UF: Gutter Punk
+
+    UF: Crusties
+
 **Dub Emo**
-See also: Screamo
+
+    See also: Screamo
+
 **Garage Punk**
-Grindcore
-Hardcore
-NT: Straight Edge
-Latino Punk
-New Romantics
-New Wave
-Oi
-Peace Punks
-Pop Punk
-Postpunk
-Protopunk
-Psychobilly
-BT: Rockabilly
-Punk
-Queercore
-UF: Homocore
-Riot Grrrl Movement
-Reggae Rockabilly
-Screamo
-Ska
-Skate Punk
-See also: Thrashcore
-Skinheads
-UF: Skins
-See also: Anti-Racist Action
-Straight Edge
-Thrashcore
-UF: Thrash
-See also: Grindcore
-BT: Hardcore
-2 Tone
-BT: Ska
+
+**Grindcore**
+
+**Hardcore**
+
+    NT: Straight Edge
+
+**Latino Punk**
+
+**New Romantics**
+
+**New Wave**
+
+**Oi**
+
+**Peace Punks**
+
+**Pop Punk**
+
+**Postpunk**
+
+**Protopunk**
+
+**Psychobilly**
+
+    BT: Rockabilly
+
+**Punk**
+
+**Queercore**
+
+    UF: Homocore
+
+**Riot Grrrl Movement**
+
+**Reggae Rockabilly**
+
+**Screamo**
+
+**Ska**
+
+**Skate Punk**
+
+    See also: Thrashcore
+
+**Skinheads**
+
+    UF: Skins
+
+    See also: Anti-Racist Action
+
+**Straight Edge**
+
+**Thrashcore**
+
+    UF: Thrash
+
+    See also: Grindcore
+
+    BT: Hardcore
+
+**2 Tone**
+
+    BT: Ska
