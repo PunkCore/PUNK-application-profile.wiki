@@ -42,7 +42,7 @@ http://purl.org/ontology/mo/
 | **PunkCore Label**      | Title                                      |
 | **Defined by**          | http://dublincore.org/documents/dcmi-terms |
 | **Source Definition**   | A name given to the resource.              |
-| **PunkCore Definition** |                                            |
+| **PunkCore Definition** | --                                           |
 | **Type of term**        | Element                                    |
 | **Refines**             |                                            |
 | **Refined by**          | Alternative title                          |
@@ -57,7 +57,7 @@ http://purl.org/ontology/mo/
 | **PunkCore Label**      | Alternative title                                      |
 | **Defined by**          | http://dublincore.org/documents/dcmi-terms |
 | **Source Definition**   | An alternative name for the resource.            |
-| **PunkCore Definition** |                                            |
+| **PunkCore Definition** | --                                           |
 | **Type of term**        | Element                                    |
 | **Refines**             |    Title                                        |
 | **Refined by**          |                           |
@@ -72,10 +72,8 @@ http://purl.org/ontology/mo/
 | **PunkCore Label**      | Date created                                     |
 | **Defined by**          | http://dublincore.org/documents/dcmi-terms |
 | **Source Definition**   | Date of creation of the resource.            |
-| **PunkCore Definition** |                                            |
+| **PunkCore Definition** | --                                           |
 | **Type of term**        | Element                                    |
-| **Refines**             |                                          |
-| **Refined by**          |                           |
 | **Obligation**          | Required when applicable                                   |
 | **Occurrence**          | Not repeatable                             |
 <br />
@@ -87,7 +85,7 @@ http://purl.org/ontology/mo/
 | **PunkCore Label**      | Date issued                                     |
 | **Defined by**          | http://dublincore.org/documents/dcmi-terms |
 | **Source Definition**   | Date of formal issuance (e.g., publication) of the resource.            |
-| **PunkCore Definition** |                                            |
+| **PunkCore Definition** | --                                           |
 | **Type of term**        | Element                                    |
 | **Refines**             | Date created                                         |
 | **Refined by**          |                           |
@@ -102,7 +100,7 @@ http://purl.org/ontology/mo/
 | **PunkCore Label**      | Date of copyright                                     |
 | **Defined by**          | http://dublincore.org/documents/dcmi-terms |
 | **Source Definition**   | Date of copyright.            |
-| **PunkCore Definition** |                                            |
+| **PunkCore Definition** | --                                           |
 | **Type of term**        | Element                                    |
 | **Refines**             | Date created                                         |
 | **Refined by**          |                           |
@@ -117,10 +115,8 @@ http://purl.org/ontology/mo/
 | **PunkCore Label**      | Format                                     |
 | **Defined by**          | http://dublincore.org/documents/dcmi-terms |
 | **Source Definition**   | The file format, physical medium, or dimensions of the resource.            |
-| **PunkCore Definition** |                                            |
+| **PunkCore Definition** | --                                           |
 | **Type of term**        | Element                                    |
-| **Refines**             |                                          |
-| **Refined by**          |                           |
 | **Obligation**          | Optional                                   |
 | **Occurrence**          | Not repeatable                             |
 <br />
@@ -132,10 +128,8 @@ http://purl.org/ontology/mo/
 | **PunkCore Label**      | Size/Duration                                     |
 | **Defined by**          | http://dublincore.org/documents/dcmi-terms |
 | **Source Definition**   | The size or duration of the resource.          |
-| **PunkCore Definition** |                                            |
+| **PunkCore Definition** | --                                           |
 | **Type of term**        | Element                                    |
-| **Refines**             |                                          |
-| **Refined by**          |                           |
 | **Obligation**          | Optional                                   |
 | **Occurrence**          | Repeatable                             |
 <br />
@@ -147,8 +141,37 @@ http://purl.org/ontology/mo/
 | **PunkCore Label**      | Type                                    |
 | **Defined by**          | http://dublincore.org/documents/dcmi-terms |
 | **Source Definition**   | The nature or genre of the resource.         |
-| **PunkCore Definition** |                                            |
+| **PunkCore Definition** | --                                           |
 | **Source comments** | Recommended best practice is to use a controlled vocabulary such as the DCMI Type Vocabulary [DCMITYPE]. To describe the file format, physical medium, or dimensions of the resource, use the Format element.                                           |
 | **Type of term**        | Element                                    |
 | **Obligation**          | Optional                                   |
+| **Occurrence**          | Repeatable                             |
+<br />
+
+|   | **Language** |
+|------|---|
+| **Name of Term**        | dc:language                                 |
+| **Term URI**            | http://purl.org/dc/terms/language             |
+| **PunkCore Label**      | Language                                     |
+| **Defined by**          | http://dublincore.org/documents/dcmi-terms |
+| **Source Definition**   | A language of the resource.          |
+| **PunkCore Definition** | --                                           |
+| **Source comments** | Recommended best practice is to use a controlled vocabulary such as RFC 4646 [RFC4646].                                           |
+| **Type of term**        | Element                                    |
+| **Obligation**          | Optional                                   |
+| **Occurrence**          | Repeatable                             |
+<br />
+
+|   | **Description** |
+|------|---|
+| **Name of Term**        | dc:description                                 |
+| **Term URI**            | http://purl.org/dc/terms/description             |
+| **PunkCore Label**      | Description                                     |
+| **Defined by**          | http://dublincore.org/documents/dcmi-terms |
+| **Source Definition**   | An account of the resource.          |
+| **PunkCore Definition** | --                                           |
+| **Refines** |                                            |
+| **Refined by** | Contents                                           |
+| **Type of term**        | Element                                    |
+| **Obligation**          | Required                                   |
 | **Occurrence**          | Repeatable                             |
