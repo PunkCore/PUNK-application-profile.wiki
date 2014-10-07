@@ -244,3 +244,75 @@ Hardcore.                                     |
 | **Type of term**        | Element                                    |
 | **Obligation**          | Optional                                 |
 | **Occurrence**          | Repeatable                             |
+<br />
+
+|   | **Subject** |
+|------|---|
+| **Name of Term**        | dc:subject                                 |
+| **Term URI**            | http://purl.org/dc/terms/subject             |
+| **PunkCore Label**      | Subject                                     |
+| **Defined by**          | http://dublincore.org/documents/dcmi-terms |
+| **Source Definition**   | The topic of the resource.        |
+| **PunkCore Definition** | --                                     |
+| **Source comments** | Typically, the subject will be represented using keywords, key phrases, or classification codes. Recommended best practice is to use a controlled vocabulary.                                    |
+| **PunkCore comments** | --                                  |
+| **Type of term**        | Element                                    |
+| **Obligation**          | Required                                 |
+| **Occurrence**          | Repeatable                             |
+<br />
+
+|   | **Citations/References** |
+|------|---|
+| **Name of Term**        | dc:references                                 |
+| **Term URI**            | http://purl.org/dc/terms/references             |
+| **PunkCore Label**      | Citations/References                                     |
+| **Defined by**          | http://dublincore.org/documents/dcmi-terms |
+| **Source Definition**   | A related resource that is referenced, cited, or otherwise pointed to by the described resource.        |
+| **PunkCore Definition** | --                                     |
+| **Type of term**        | Element                                    |
+| **Obligation**          | Optional                                 |
+| **Occurrence**          | Repeatable                             |
+<br />
+
+|   | **Source** |
+|------|---|
+| **Name of Term**        | dc:source                                |
+| **Term URI**            | http://purl.org/dc/terms/source             |
+| **PunkCore Label**      | Source                                   |
+| **Defined by**          | http://dublincore.org/documents/dcmi-terms |
+| **Source Definition**   | A related resource from which the described resource is derived.        |
+| **PunkCore Definition** | --                                     |
+| **Source comments** | The described resource may be derived from the related resource in whole or in part. Recommended best practice is to identify the related resource by means of a string conforming to a formal identification system. |
+| **PunkCore comments** | -- |
+| **Type of term**        | Element                                    |
+| **Obligation**          | Optional                                 |
+| **Occurrence**          | Repeatable                             |
+<br />
+
+|   | **Owner** |
+|------|---|
+| **Name of Term**        | marcrel:owner                                 |
+| **Term URI**            | http://id.loc.gov/vocabulary/relators/own             |
+| **PunkCore Label**      | Owner                                     |
+| **Defined by**          | http://id.loc.gov |
+| **Source Definition**   | A person, family, or organization that currently owns an item or collection, i.e.has legal possession of a resource.        |
+| **PunkCore Definition** | --                                     |
+| **Type of term**        | Element                                    |
+| **Obligation**          | Optional                                 |
+| **Occurrence**          | Repeatable                             |
+<br />
+
+|   | **Rights** |
+|------|---|
+| **Name of Term**        | dc:rights                                 |
+| **Term URI**            | http://purl.org/dc/terms/rights             |
+| **PunkCore Label**      | Rights                                     |
+| **Defined by**          | http://dublincore.org/documents/dcmi-terms |
+| **Source Definition**   | Information about rights held in and over the resource.       |
+| **PunkCore Definition** | --                                     |
+| **Source comments** | Typically, rights information includes a statement about various property rights associated with the resource, including intellectual property rights. |
+| **PunkCore comments** | -- |
+| **Type of term**        | Element                                    |
+| **Obligation**          | Optional                                 |
+| **Occurrence**          | Repeatable                             |
+<br />
