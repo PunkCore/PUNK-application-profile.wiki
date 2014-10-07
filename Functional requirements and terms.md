@@ -33,3 +33,16 @@ http://xmlns.com/foaf/spec/
 Music Ontology (mo)  
 http://purl.org/ontology/mo/
 
+### Terms
+
+| **Name of Term**        | dc: title                                  |
+| **Term URI**            | http://purl.org/dc/terms/title             |
+| **PunkCore Label**      | Title                                      |
+| **Defined by**          | http://dublincore.org/documents/dcmi-terms |
+| **Source Definition**   | A name given to the resource.              |
+| **PunkCore Definition** |                                            |
+| **Type of term**        | Element                                    |
+| **Refines**             |                                            |
+| **Refined by**          | Alternative title                          |
+| **Obligation**          | Required                                   |
+| **Occurrence**          | Not repeatable                             |
