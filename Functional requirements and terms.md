@@ -35,6 +35,8 @@ http://purl.org/ontology/mo/
 
 ### Terms
 
+|   | **Title** |
+|------|---|
 | **Name of Term**        | dc: title                                  |
 | **Term URI**            | http://purl.org/dc/terms/title             |
 | **PunkCore Label**      | Title                                      |
