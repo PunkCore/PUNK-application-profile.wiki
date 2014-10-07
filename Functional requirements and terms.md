@@ -118,7 +118,7 @@ http://purl.org/ontology/mo/
 | **PunkCore Definition** | --                                           |
 | **Type of term**        | Element                                    |
 | **Obligation**          | Optional                                   |
-| **Occurrence**          | Not repeatable                             |
+| **Occurrence**          | Repeatable                             |
 <br />
 
 |   | **Size/Duration** |
@@ -174,4 +174,45 @@ http://purl.org/ontology/mo/
 | **Refined by** | Contents                                           |
 | **Type of term**        | Element                                    |
 | **Obligation**          | Required                                   |
+| **Occurrence**          | Repeatable                             |
+
+|   | **Contents** |
+|------|---|
+| **Name of Term**        | dc:tableOfContents                                 |
+| **Term URI**            | http://purl.org/dc/terms/tableOfContents             |
+| **PunkCore Label**      | Contents                                     |
+| **Defined by**          | http://dublincore.org/documents/dcmi-terms |
+| **Source Definition**   | A list of subunits of the resource.          |
+| **PunkCore Definition** | A list of subunits of the resource, including track listings, liner notes, or related accessories which will not be individually described.                                           |
+| **Refines** | Description                                           |
+| **Refined by** |                                            |
+| **Type of term**        | Element                                    |
+| **Obligation**          | Optional                                   |
+| **Occurrence**          | Repeatable                             |
+<br />
+
+|   | **Publisher** |
+|------|---|
+| **Name of Term**        | dc:publisher                                 |
+| **Term URI**            | http://purl.org/dc/terms/publisher             |
+| **PunkCore Label**      | Publisher                                     |
+| **Defined by**          | http://dublincore.org/documents/dcmi-terms |
+| **Source Definition**   | An entity responsible for making the resource available.         |
+| **PunkCore Definition** | --                                          |
+| **Type of term**        | Element                                    |
+| **Obligation**          | Required when applicable                                   |
+| **Occurrence**          | Repeatable                             |
+<br />
+
+|   | **Scene** |
+|------|---|
+| **Name of Term**        | dc:coverage                                 |
+| **Term URI**            | http://purl.org/dc/terms/coverage             |
+| **PunkCore Label**      | Scene                                     |
+| **Defined by**          | http://dublincore.org/documents/dcmi-terms |
+| **Source Definition**   | The spatial or temporal topic of the resource, the spatial applicability of the resource, or the jurisdiction under which the resource is relevant.        |
+| **PunkCore Definition** | A subculture designation based on a time, place, or style. Example: DC
+Hardcore.                                     |
+| **Type of term**        | Element                                    |
+| **Obligation**          | Optional                                  |
 | **Occurrence**          | Repeatable                             |
