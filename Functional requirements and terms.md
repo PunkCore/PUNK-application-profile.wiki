@@ -43,7 +43,7 @@ Music Ontology (mo)
 [Date issued](#date-issued)  
 [Date of copyright](#date-of-copyright)  
 [Format](#format)  
-[Size/duration](#size-or-duration)  
+[Size or duration](#size-or-duration)  
 [Type](#type)  
 [Language](#language)  
 [Description](#description)  
@@ -396,7 +396,7 @@ Hardcore.                                     |
 | **Defined by**          | http://xmlns.com/foaf/spec/ |
 | **Source Definition**   | A subclass of Agent       |
 | **PunkCore Definition** | Used to describe a musical group, i.e. a band, or a collective of some other type such as a theater company, or artists’ collective.       |
-| **Source comments** | The Group class represents a collection of individual agents (and may itself play the role of a Agent, ie. something that can perform actions). While a Group has the characteristics of a Agent, it is also associated with a number of other Agents (typically people) who constitute the Group. While the formal description of membership criteria for a Group may be complex, the basic mechanism for saying that someone is in a Group is very simple. We simply use a member property of the Group to indicate the agents that are members of the group.  |
+| **Source comments** | The Group class represents a collection of individual agents (and may itself play the role of a Agent, i.e. something that can perform actions). While a Group has the characteristics of a Agent, it is also associated with a number of other Agents (typically people) who constitute the Group. While the formal description of membership criteria for a Group may be complex, the basic mechanism for saying that someone is in a Group is very simple. We simply use a member property of the Group to indicate the agents that are members of the group.  |
 | **PunkCore comments** | -- |
 | **Refines** | Agent |
 | **Refined by** | Member |
@@ -446,7 +446,7 @@ Hardcore.                                     |
 | **Defined by**          | http://xmlns.com/foaf/spec/ |
 | **Source Definition**   | An organization.       |
 | **PunkCore Definition** | --       |
-| **Source comments** | The Organization class represents a kind of Agent corresponding to social instititutions such as companies, societies etc. |
+| **Source comments** | The Organization class represents a kind of Agent corresponding to social institutions such as companies, societies etc. |
 | **PunkCore comments** | --|
 | **Type of term** | Sub-class |
 | **Refines** | Agent |
