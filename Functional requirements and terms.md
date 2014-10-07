@@ -35,11 +35,13 @@ Music Ontology (mo)
 
 ## Terms
 
-[Title](#title)
+### Resource
 
-[Alternative title](#alternative-title)
+[Title](#title)  
 
-[Date created](#date-created)
+[Alternative title](#alternative-title)  
+
+[Date created](#date-created)  
 
 [Date issued](#date-issued)
 
@@ -71,7 +73,9 @@ Music Ontology (mo)
 
 [Owner](#owner)
 
-[Rights](#rights)
+[Rights](#rights)  
+
+### Agent
 
 [Group](#group)
 
@@ -86,6 +90,8 @@ Music Ontology (mo)
 [Discography](#discography)
 
 [Bibliography](#bibliography)
+
+### Event
 
 [Event title](#event-title)
 
