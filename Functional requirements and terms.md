@@ -216,3 +216,31 @@ Hardcore.                                     |
 | **Type of term**        | Element                                    |
 | **Obligation**          | Optional                                  |
 | **Occurrence**          | Repeatable                             |
+<br />
+
+|   | **Identifier** |
+|------|---|
+| **Name of Term**        | dc:identifier                                 |
+| **Term URI**            | http://purl.org/dc/terms/identifier             |
+| **PunkCore Label**      | Identifier                                     |
+| **Defined by**          | http://dublincore.org/documents/dcmi-terms |
+| **Source Definition**   | An unambiguous reference to the resource within a given context.        |
+| **PunkCore Definition** | --                                     |
+| **Type of term**        | Element                                    |
+| **Obligation**          | Required if applicable                                  |
+| **Occurrence**          | Repeatable                             |
+<br />
+
+|   | **Genre** |
+|------|---|
+| **Name of Term**        | mods:genre                                 |
+| **Term URI**            | http://www.loc.gov/mods/             |
+| **PunkCore Label**      | Genre                                     |
+| **Defined by**          | http://www.loc.gov/mods/ |
+| **Source Definition**   | A term or terms that designate a category characterizing a particular style, form, or content, such as artistic, musical, literary composition, etc.        |
+| **PunkCore Definition** | --                                     |
+| **Source comments** | --                                     |
+| **PunkCore comments** | Recommend use of PunkCore genre list as controlled vocabulary.                                  |
+| **Type of term**        | Element                                    |
+| **Obligation**          | Optional                                 |
+| **Occurrence**          | Repeatable                             |
