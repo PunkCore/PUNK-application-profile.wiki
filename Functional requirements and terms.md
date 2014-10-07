@@ -47,8 +47,8 @@ http://purl.org/ontology/mo/
 | **Refines**             |                                            |
 | **Refined by**          | Alternative title                          |
 | **Obligation**          | Required                                   |
-| **Occurrence**          | Not repeatable                             |
-
+| **Occurrence**          | Not repeatable                             |  
+<br />
 
 |   | **Alternative Title** |
 |------|---|
@@ -60,6 +60,97 @@ http://purl.org/ontology/mo/
 | **PunkCore Definition** |                                            |
 | **Type of term**        | Element                                    |
 | **Refines**             |    Title                                        |
+| **Refined by**          |                           |
+| **Obligation**          | Optional                                   |
+| **Occurrence**          | Repeatable                             |
+<br />
+
+|   | **Date created** |
+|------|---|
+| **Name of Term**        | dc:created                                  |
+| **Term URI**            | http://purl.org/dc/terms/created             |
+| **PunkCore Label**      | Date created                                     |
+| **Defined by**          | http://dublincore.org/documents/dcmi-terms |
+| **Source Definition**   | Date of creation of the resource.            |
+| **PunkCore Definition** |                                            |
+| **Type of term**        | Element                                    |
+| **Refines**             |                                          |
+| **Refined by**          |                           |
+| **Obligation**          | Required when applicable                                   |
+| **Occurrence**          | Not repeatable                             |
+<br />
+
+|   | **Date issued** |
+|------|---|
+| **Name of Term**        | dc:issued                                  |
+| **Term URI**            | http://purl.org/dc/terms/issued             |
+| **PunkCore Label**      | Date issued                                     |
+| **Defined by**          | http://dublincore.org/documents/dcmi-terms |
+| **Source Definition**   | Date of formal issuance (e.g., publication) of the resource.            |
+| **PunkCore Definition** |                                            |
+| **Type of term**        | Element                                    |
+| **Refines**             | Date created                                         |
+| **Refined by**          |                           |
+| **Obligation**          | Required when applicable                                   |
+| **Occurrence**          | Repeatable                             |
+<br />
+
+|   | **Date of copyright** |
+|------|---|
+| **Name of Term**        | dc:dateCopyrighted                                  |
+| **Term URI**            | http://purl.org/dc/terms/dateCopyrighted             |
+| **PunkCore Label**      | Date of copyright                                     |
+| **Defined by**          | http://dublincore.org/documents/dcmi-terms |
+| **Source Definition**   | Date of copyright.            |
+| **PunkCore Definition** |                                            |
+| **Type of term**        | Element                                    |
+| **Refines**             | Date created                                         |
+| **Refined by**          |                           |
+| **Obligation**          | Required when applicable                                   |
+| **Occurrence**          | Repeatable                             |
+<br />
+
+|   | **Format** |
+|------|---|
+| **Name of Term**        | dc:format                                  |
+| **Term URI**            | http://purl.org/dc/terms/format             |
+| **PunkCore Label**      | Format                                     |
+| **Defined by**          | http://dublincore.org/documents/dcmi-terms |
+| **Source Definition**   | The file format, physical medium, or dimensions of the resource.            |
+| **PunkCore Definition** |                                            |
+| **Type of term**        | Element                                    |
+| **Refines**             |                                          |
+| **Refined by**          |                           |
+| **Obligation**          | Optional                                   |
+| **Occurrence**          | Not repeatable                             |
+<br />
+
+|   | **Size/Duration** |
+|------|---|
+| **Name of Term**        | dc:extent                                 |
+| **Term URI**            | http://purl.org/dc/terms/extent             |
+| **PunkCore Label**      | Size/Duration                                     |
+| **Defined by**          | http://dublincore.org/documents/dcmi-terms |
+| **Source Definition**   | The size or duration of the resource.          |
+| **PunkCore Definition** |                                            |
+| **Type of term**        | Element                                    |
+| **Refines**             |                                          |
+| **Refined by**          |                           |
+| **Obligation**          | Optional                                   |
+| **Occurrence**          | Repeatable                             |
+<br />
+
+|   | **Type** |
+|------|---|
+| **Name of Term**        | dc:type                                 |
+| **Term URI**            | http://purl.org/dc/terms/type             |
+| **PunkCore Label**      | Type                                    |
+| **Defined by**          | http://dublincore.org/documents/dcmi-terms |
+| **Source Definition**   | The nature or genre of the resource.         |
+| **PunkCore Definition** |                                            |
+| **Source comments** | Recommended best practice is to use a controlled vocabulary such as the DCMI Type Vocabulary [DCMITYPE]. To describe the file format, physical medium, or dimensions of the resource, use the Format element.                                           |
+| **Type of term**        | Element                                    |
+| **Refines**             |                                          |
 | **Refined by**          |                           |
 | **Obligation**          | Optional                                   |
 | **Occurrence**          | Repeatable                             |
