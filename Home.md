@@ -10,3 +10,18 @@ medium, and genre.
 * Obtain – users should ultimately be able to use the metadata to access a resource, either via loan or purchase, or by visiting an archive or website. 
 
 PunkCore is not intended to fully describe musical works. Ontologies have already been developed that richly capture musical works, recordings, and movements, and PunkCore should be regarded as an enrichment to these schemas in that it provides the contextual background for musical works associated with the Punk movement.
+
+### Namespaces used, with prefixes
+
+Dublin Core metadata terms (dc) – http://dublincore.org/documents/dcmi-terms/
+
+LODE: an ontology for Linking Open Descriptions of Events (lode) – http://linkedevents.org/ontology/
+
+MODS: Metadata Object Description Schema (mods) – http://www.loc.gov/mods/
+
+MARC relator terms (marcrel) – http://id.loc.gov/
+
+FOAF Vocabulary specification (foaf) - http://xmlns.com/foaf/spec/
+
+Music Ontology (mo) – http://purl.org/ontology/mo/
+
