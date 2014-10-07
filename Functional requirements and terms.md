@@ -150,7 +150,5 @@ http://purl.org/ontology/mo/
 | **PunkCore Definition** |                                            |
 | **Source comments** | Recommended best practice is to use a controlled vocabulary such as the DCMI Type Vocabulary [DCMITYPE]. To describe the file format, physical medium, or dimensions of the resource, use the Format element.                                           |
 | **Type of term**        | Element                                    |
-| **Refines**             |                                          |
-| **Refined by**          |                           |
 | **Obligation**          | Optional                                   |
 | **Occurrence**          | Repeatable                             |
