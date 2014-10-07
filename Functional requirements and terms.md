@@ -62,7 +62,9 @@ Music Ontology (mo)
 ### Agent
 
 [Group](#group)  
-[Member](#member)  
+[Member](#member)
+[Person](#person)
+[Organization](#organization)  
 [Name](#name)  
 [Biographical or historical information](#biographical-or-historical-information)  
 [Dates active](#dates-active)  
@@ -397,8 +399,8 @@ Hardcore.                                     |
 | **Source comments** | The Group class represents a collection of individual agents (and may itself play the role of a Agent, ie. something that can perform actions). While a Group has the characteristics of a Agent, it is also associated with a number of other Agents (typically people) who constitute the Group. While the formal description of membership criteria for a Group may be complex, the basic mechanism for saying that someone is in a Group is very simple. We simply use a member property of the Group to indicate the agents that are members of the group.  |
 | **PunkCore comments** | -- |
 | **Refines** | Agent |
-| **Refined by** | Members |
-| **Type of term**        | Element           |
+| **Refined by** | Member |
+| **Type of term**        | Sub-class           |
 | **Obligation**          | Required when applicable                                 |
 | **Occurrence**          | Repeatable                             |
 <br />
@@ -415,6 +417,42 @@ Hardcore.                                     |
 | **Type of term**        | Element                                    |
 | **Obligation**          | Required when applicable                                 |
 | **Occurrence**          | Repeatable                             |
+<br />
+
+#### Person
+|   |  |
+|------|---|
+| **Name of Term**        | foaf:person   |
+| **Term URI**            | http://xmlns.com/foaf/spec/#term_Person   |
+| **PunkCore Label**      | Person  |
+| **Defined by**          | http://xmlns.com/foaf/spec/ |
+| **Source Definition**   | A person.       |
+| **PunkCore Definition** | --       |
+| **Source comments** | The Person class represents people. Something is a Person if it is a person. We don't nitpic about whether they're alive, dead, real, or imaginary. The Person class is a sub-class of the Agent class, since all people are considered 'agents' in FOAF. |
+| **PunkCore comments** | --|
+| **Type of term**  | Sub-class    |
+| **Refines** | Agent |
+| **Refined by** | Member |
+| **Obligation**          | Required when applicable   |
+| **Occurrence**          | Repeatable                 |
+<br />
+
+#### Organization
+|   |  |
+|------|---|
+| **Name of Term**        | foaf:organization   |
+| **Term URI**            | http://xmlns.com/foaf/spec/#term_Organization   |
+| **PunkCore Label**      | Organization  |
+| **Defined by**          | http://xmlns.com/foaf/spec/ |
+| **Source Definition**   | An organization.       |
+| **PunkCore Definition** | --       |
+| **Source comments** | The Organization class represents a kind of Agent corresponding to social instititutions such as companies, societies etc. |
+| **PunkCore comments** | --|
+| **Type of term** | Sub-class |
+| **Refines** | Agent |
+| **Refined by** |  |
+| **Obligation**          | Required when applicable   |
+| **Occurrence**          | Repeatable                 |
 <br />
 
 #### Name
