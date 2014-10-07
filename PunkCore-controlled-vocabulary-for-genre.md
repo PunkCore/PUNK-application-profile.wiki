@@ -2,25 +2,25 @@ The following is the controlled vocabulary developed for the Genre attribute in 
 
 **Afropunk**
  
-    UF: *Afro-punk*
+    UF: Afro-punk
 
 **Alternative/Indie Rock**
 
 **Anti-Racist Action** 
 
-    UF: _Anti-racist skins_ 
+    UF: Anti-racist skins 
 
 **Cowpunk**
  
 **Crust Punk**
 
-    UF: _Gutter Punk_
+    UF: Gutter Punk
 
-    UF: _Crusties_
+    UF: Crusties
 
 **Dub Emo**
 
-    See also: _Screamo_
+    See also: Screamo
 
 **Garage Punk**
 
@@ -28,7 +28,7 @@ The following is the controlled vocabulary developed for the Genre attribute in 
 
 **Hardcore**
 
-    NT: _Straight Edge_
+    NT: Straight Edge
 
 **Latino Punk**
 
@@ -48,13 +48,13 @@ The following is the controlled vocabulary developed for the Genre attribute in 
 
 **Psychobilly**
 
-    BT: _Rockabilly_
+    BT: Rockabilly
 
 **Punk**
 
 **Queercore**
 
-    UF: _Homocore_
+    UF: Homocore
 
 **Riot Grrrl Movement**
 
@@ -66,24 +66,24 @@ The following is the controlled vocabulary developed for the Genre attribute in 
 
 **Skate Punk**
 
-    See also: _Thrashcore_
+    See also: Thrashcore
 
 **Skinheads**
 
-    UF: _Skins_
+    UF: Skins
 
-    See also: _Anti-Racist Action_
+    See also: Anti-Racist Action
 
 **Straight Edge**
 
 **Thrashcore**
 
-    UF: _Thrash_
+    UF: Thrash
 
-    See also: _Grindcore_
+    See also: Grindcore
 
-    BT: _Hardcore_
+    BT: Hardcore
 
 **2 Tone**
 
-    BT: _Ska_
+    BT: Ska
