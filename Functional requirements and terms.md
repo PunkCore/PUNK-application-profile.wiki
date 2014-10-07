@@ -414,3 +414,61 @@ Hardcore.                                     |
 | **Obligation**          | Optional          |
 | **Occurrence**          | Repeatable       |
 <br />
+
+### Event
+
+|   | **Event title** |
+|------|---|
+| **Name of Term**        | dc:title             |
+| **Term URI**            | http://purl.org/dc/terms/title          |
+| **PunkCore Label**      | Event title              |
+| **Defined by**          | http://dublincore.org/documents/dcmi-terms |
+| **Source Definition**   | A name given to the resource.     |
+| **PunkCore Definition** | The name given to an event associated with a resource.   |
+| **Type of term**        | Element       |
+| **Obligation**          | Required when applicable        |
+| **Occurrence**          | Not repeatable       |
+<br />
+
+|   | **Event place** |
+|------|---|
+| **Name of Term**        | lode:atPlace             |
+| **Term URI**            | http://linkedevents.org/ontology/atPlace          |
+| **PunkCore Label**      | Event place              |
+| **Defined by**          | http://linkedevents.org/ontology/ |
+| **Source Definition**   | [The value of this property is] a named or relatively specified place that is where an event happened.     |
+| **PunkCore Definition** | The location at which an event took place.   |
+| **Source comments** | This property relates an event to some meaningful place, which may have a name (e.g. "Paris") or may be defined relative to some other entity or entities (e.g. "the unincorporated area between Carson and Harbor Gateway"). An event may be related to more than one such place. |
+| **PunkCore comments** | -- |
+| **Type of term**        | Element       |
+| **Obligation**          | Required when applicable        |
+| **Occurrence**          | Repeatable       |
+<br />
+
+|   | **Event description** |
+|------|---|
+| **Name of Term**        | dc:description            |
+| **Term URI**            | http://purl.org/dc/terms/description          |
+| **PunkCore Label**      | Event description              |
+| **Defined by**          | http://dublincore.org/documents/dcmi-terms |
+| **Source Definition**   | An account of the resource.    |
+| **PunkCore Definition** | An account of an event.   |
+| **Type of term**        | Element       |
+| **Obligation**          | Required when applicable       |
+| **Occurrence**          | Repeatable       |
+<br />
+
+|   | **Event time** |
+|------|---|
+| **Name of Term**        | lode:atTime            |
+| **Term URI**            | http://linkedevents.org/ontology/atTime          |
+| **PunkCore Label**      | Event time             |
+| **Defined by**          | http://linkedevents.org/ontology/ |
+| **Source Definition**   | [The value of this property is] an abstract instant or interval of time that is when an event happened.    |
+| **PunkCore Definition** | An account of an event.   |
+| **Source comments** | This property relates an event to some subjectively imposed temporal boundaries, i.e. a span of time. An event can be related to only one such span of time. |
+| **PunkCore comments** | -- |
+| **Type of term**        | Element       |
+| **Obligation**          | Required when applicable       |
+| **Occurrence**          | Not repeatable       |
+<br />
