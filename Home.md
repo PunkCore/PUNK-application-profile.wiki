@@ -1,3 +1,5 @@
+### Introduction
+
 Welcome to the PunkCore wiki. PunkCore is a Dublic Core Application Profile (DCAP) in progress for the description of the culture of Punk, including its music, its places, its fashion, its artistic expression through film and art, and its artifacts such as fliers, patches, buttons, and other ephemera. It's aim is to be simple and accessible for the casual user interested in documenting their Punk collection while also allowing for more granular description for the expert user.
 
 The materials described by PunkCore potentially represent all formats, from traditional print publications to DIY zines, posters, fliers, photographs, sound recordings, video recordings, and three-dimensional objects. Because of the DIY nature of the Punk movement and general atmosphere of the music scene, many materials were not mass produced and could have unique format or preservation challenges which should be expressed in the metadata.
