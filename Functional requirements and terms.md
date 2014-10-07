@@ -1,4 +1,4 @@
-### Introduction
+## Introduction
 
 Welcome to the PunkCore wiki. PunkCore is a Dublic Core Application Profile (DCAP) in progress for the description of the culture of Punk, including its music, its places, its fashion, its artistic expression through film and art, and its artifacts such as fliers, patches, buttons, and other ephemera. It's aim is to be simple and accessible for the casual user interested in documenting their Punk collection while also allowing for more granular description for the expert user.
 
@@ -13,29 +13,95 @@ medium, and genre.
 
 PunkCore is not intended to fully describe musical works. Ontologies have already been developed that richly capture musical works, recordings, and movements, and PunkCore should be regarded as an enrichment to these schemas in that it provides the contextual background for musical works associated with the Punk movement.
 
-### Namespaces used, with prefixes
+## Namespaces used, with prefixes
 
 Dublin Core metadata terms (dc)  
-http://dublincore.org/documents/dcmi-terms/
+<http://dublincore.org/documents/dcmi-terms/>
 
 LODE: an ontology for Linking Open Descriptions of Events (lode)  
-http://linkedevents.org/ontology/
+<http://linkedevents.org/ontology/>
 
 MODS: Metadata Object Description Schema (mods)  
-http://www.loc.gov/mods/
+<http://www.loc.gov/mods/>
 
 MARC relator terms (marcrel)  
-http://id.loc.gov/
+<http://id.loc.gov/>
 
 FOAF Vocabulary specification (foaf)  
-http://xmlns.com/foaf/spec/
+<http://xmlns.com/foaf/spec/>
 
 Music Ontology (mo)  
-http://purl.org/ontology/mo/
+<http://purl.org/ontology/mo/>
 
-### Terms
+# Contents
 
-|   | **Title** |
+[Title](#title)
+
+[Alternative title](#alternative-title)
+
+[Date created](#date-created)
+
+[Date issued](#date-issued)
+
+[Date of copyright](#date-of-copyright)
+
+[Format](#format)
+
+[Size/duration](#size-or-duration)
+
+[Type](#type)
+
+[Language](#language)
+
+[Description](#description)
+
+[Contents](#contents)
+
+[Scene](#scene)
+
+[Identifier](#identifier)
+
+[Genre](#genre)
+
+[Subject](#subject)
+
+[Citations or references](#citations-or-references)
+
+[Source](#source)
+
+[Owner](#owner)
+
+[Rights](#rights)
+
+[Group](#group)
+
+[Member](#member)
+
+[Name](#name)
+
+[Biographical or historical information](#biographical-or-historical-information)
+
+[Dates active](#dates-active)
+
+[Discography](#discography)
+
+[Bibliography](#bibliography)
+
+[Event title](#event-title)
+
+[Event place](#event-place)
+
+[Event description](#event-description)
+
+[Event time](#event-time)
+
+## Terms
+
+### Resource
+
+#### Title
+
+|   |  |
 |------|---|
 | **Name of Term**        | dc:title                                  |
 | **Term URI**            | http://purl.org/dc/terms/title             |
@@ -50,7 +116,8 @@ http://purl.org/ontology/mo/
 | **Occurrence**          | Not repeatable                             |  
 <br />
 
-|   | **Alternative Title** |
+#### Alternative title
+|   | |
 |------|---|
 | **Name of Term**        | dc: title                                  |
 | **Term URI**            | http://purl.org/dc/terms/alternative             |
@@ -65,7 +132,8 @@ http://purl.org/ontology/mo/
 | **Occurrence**          | Repeatable                             |
 <br />
 
-|   | **Date created** |
+#### Date created
+|   |  |
 |------|---|
 | **Name of Term**        | dc:created                                  |
 | **Term URI**            | http://purl.org/dc/terms/created             |
@@ -78,7 +146,8 @@ http://purl.org/ontology/mo/
 | **Occurrence**          | Not repeatable                             |
 <br />
 
-|   | **Date issued** |
+#### Date issued
+|   |  |
 |------|---|
 | **Name of Term**        | dc:issued                                  |
 | **Term URI**            | http://purl.org/dc/terms/issued             |
@@ -93,7 +162,8 @@ http://purl.org/ontology/mo/
 | **Occurrence**          | Repeatable                             |
 <br />
 
-|   | **Date of copyright** |
+#### Date of copyright
+|   |  |
 |------|---|
 | **Name of Term**        | dc:dateCopyrighted                                  |
 | **Term URI**            | http://purl.org/dc/terms/dateCopyrighted             |
@@ -108,7 +178,8 @@ http://purl.org/ontology/mo/
 | **Occurrence**          | Repeatable                             |
 <br />
 
-|   | **Format** |
+#### Format
+|   |  |
 |------|---|
 | **Name of Term**        | dc:format                                  |
 | **Term URI**            | http://purl.org/dc/terms/format             |
@@ -121,11 +192,12 @@ http://purl.org/ontology/mo/
 | **Occurrence**          | Repeatable                             |
 <br />
 
-|   | **Size/Duration** |
+#### Size or Duration
+|   |  |
 |------|---|
 | **Name of Term**        | dc:extent                                 |
 | **Term URI**            | http://purl.org/dc/terms/extent             |
-| **PunkCore Label**      | Size/Duration                                     |
+| **PunkCore Label**      | Size or Duration                                     |
 | **Defined by**          | http://dublincore.org/documents/dcmi-terms |
 | **Source Definition**   | The size or duration of the resource.          |
 | **PunkCore Definition** | --                                           |
@@ -134,7 +206,8 @@ http://purl.org/ontology/mo/
 | **Occurrence**          | Repeatable                             |
 <br />
 
-|   | **Type** |
+#### Type
+|   |  |
 |------|---|
 | **Name of Term**        | dc:type                                 |
 | **Term URI**            | http://purl.org/dc/terms/type             |
@@ -148,7 +221,8 @@ http://purl.org/ontology/mo/
 | **Occurrence**          | Repeatable                             |
 <br />
 
-|   | **Language** |
+#### Language
+|   | |
 |------|---|
 | **Name of Term**        | dc:language                                 |
 | **Term URI**            | http://purl.org/dc/terms/language             |
@@ -162,7 +236,8 @@ http://purl.org/ontology/mo/
 | **Occurrence**          | Repeatable                             |
 <br />
 
-|   | **Description** |
+#### Description
+|   |  |
 |------|---|
 | **Name of Term**        | dc:description                                 |
 | **Term URI**            | http://purl.org/dc/terms/description             |
@@ -176,7 +251,8 @@ http://purl.org/ontology/mo/
 | **Obligation**          | Required                                   |
 | **Occurrence**          | Repeatable                             |
 
-|   | **Contents** |
+#### Contents
+|   | |
 |------|---|
 | **Name of Term**        | dc:tableOfContents                                 |
 | **Term URI**            | http://purl.org/dc/terms/tableOfContents             |
@@ -204,7 +280,8 @@ http://purl.org/ontology/mo/
 | **Occurrence**          | Repeatable                             |
 <br />
 
-|   | **Scene** |
+#### Scene
+|   |  |
 |------|---|
 | **Name of Term**        | dc:coverage                                 |
 | **Term URI**            | http://purl.org/dc/terms/coverage             |
@@ -218,7 +295,8 @@ Hardcore.                                     |
 | **Occurrence**          | Repeatable                             |
 <br />
 
-|   | **Identifier** |
+#### Identifier
+|   |  |
 |------|---|
 | **Name of Term**        | dc:identifier                                 |
 | **Term URI**            | http://purl.org/dc/terms/identifier             |
@@ -231,7 +309,8 @@ Hardcore.                                     |
 | **Occurrence**          | Repeatable                             |
 <br />
 
-|   | **Genre** |
+#### Genre
+|   | |
 |------|---|
 | **Name of Term**        | mods:genre                                 |
 | **Term URI**            | http://www.loc.gov/mods/             |
@@ -246,7 +325,8 @@ Hardcore.                                     |
 | **Occurrence**          | Repeatable                             |
 <br />
 
-|   | **Subject** |
+#### Subject
+|   |  |
 |------|---|
 | **Name of Term**        | dc:subject                                 |
 | **Term URI**            | http://purl.org/dc/terms/subject             |
@@ -261,11 +341,12 @@ Hardcore.                                     |
 | **Occurrence**          | Repeatable                             |
 <br />
 
-|   | **Citations/References** |
+#### Citations or references
+|   |  |
 |------|---|
 | **Name of Term**        | dc:references                                 |
 | **Term URI**            | http://purl.org/dc/terms/references             |
-| **PunkCore Label**      | Citations/References                                     |
+| **PunkCore Label**      | Citations or references                                     |
 | **Defined by**          | http://dublincore.org/documents/dcmi-terms |
 | **Source Definition**   | A related resource that is referenced, cited, or otherwise pointed to by the described resource.        |
 | **PunkCore Definition** | --                                     |
@@ -274,7 +355,8 @@ Hardcore.                                     |
 | **Occurrence**          | Repeatable                             |
 <br />
 
-|   | **Source** |
+#### Source
+|   |  |
 |------|---|
 | **Name of Term**        | dc:source                                |
 | **Term URI**            | http://purl.org/dc/terms/source             |
@@ -289,7 +371,8 @@ Hardcore.                                     |
 | **Occurrence**          | Repeatable                             |
 <br />
 
-|   | **Owner** |
+#### Owner
+|   |  |
 |------|---|
 | **Name of Term**        | marcrel:owner                                 |
 | **Term URI**            | http://id.loc.gov/vocabulary/relators/own             |
@@ -302,7 +385,8 @@ Hardcore.                                     |
 | **Occurrence**          | Repeatable                             |
 <br />
 
-|   | **Rights** |
+#### Rights
+|   |  |
 |------|---|
 | **Name of Term**        | dc:rights                                 |
 | **Term URI**            | http://purl.org/dc/terms/rights             |
@@ -318,7 +402,9 @@ Hardcore.                                     |
 <br />
 
 ### Agent
-|   | **Group** |
+
+#### Group
+|   |  |
 |------|---|
 | **Name of Term**        | foaf:group                                |
 | **Term URI**            | http://xmlns.com/foaf/spec/#term_Group             |
@@ -335,7 +421,8 @@ Hardcore.                                     |
 | **Occurrence**          | Repeatable                             |
 <br />
 
-|   | **Member** |
+#### Member
+|   |  |
 |------|---|
 | **Name of Term**        | foaf:member                                 |
 | **Term URI**            | http://xmlns.com/foaf/spec/#term_member             |
@@ -348,7 +435,8 @@ Hardcore.                                     |
 | **Occurrence**          | Repeatable                             |
 <br />
 
-|   | **Name** |
+#### Name
+|   |  |
 |------|---|
 | **Name of Term**        | foaf:name                                 |
 | **Term URI**            | http://xmlns.com/foaf/spec/#term_member             |
@@ -363,11 +451,12 @@ Hardcore.                                     |
 | **Occurrence**          | Repeatable                             |
 <br />
 
-|   | **Biographical/Historical information** |
+#### Biographical or historical information
+|   |  |
 |------|---|
 | **Name of Term**        | dc:description                                 |
 | **Term URI**            | http://purl.org/dc/terms/description             |
-| **PunkCore Label**      | Biographical/Historical information              |
+| **PunkCore Label**      | Biographical or historical information              |
 | **Defined by**          | http://dublincore.org/documents/dcmi-terms |
 | **Source Definition**   | Description may include but is not limited to: an abstract, a table of contents, a graphical representation, or a free-text account of the resource.      |
 | **PunkCore Definition** | Used to provide biographical or historical information about an agent.       |
@@ -376,7 +465,8 @@ Hardcore.                                     |
 | **Occurrence**          | Not repeatable       |
 <br />
 
-|   | **Dates active** |
+#### Dates active
+|   |  |
 |------|---|
 | **Name of Term**        | dc:temporal                                 |
 | **Term URI**            | http://purl.org/dc/terms/temporal            |
@@ -389,7 +479,8 @@ Hardcore.                                     |
 | **Occurrence**          | Not repeatable       |
 <br />
 
-|   | **Discography** |
+#### Discography
+|   |  |
 |------|---|
 | **Name of Term**        | mo:discography                                 |
 | **Term URI**            | http://purl.org/ontology/mo/discography            |
@@ -402,7 +493,8 @@ Hardcore.                                     |
 | **Occurrence**          | Repeatable       |
 <br />
 
-|   | **Bibliography** |
+#### Bibliography
+|   | |
 |------|---|
 | **Name of Term**        | dc:bibliographicCitation             |
 | **Term URI**            | http://purl.org/dc/terms/bibliographicCitation          |
@@ -417,7 +509,8 @@ Hardcore.                                     |
 
 ### Event
 
-|   | **Event title** |
+#### Event title
+|   |  |
 |------|---|
 | **Name of Term**        | dc:title             |
 | **Term URI**            | http://purl.org/dc/terms/title          |
@@ -430,7 +523,8 @@ Hardcore.                                     |
 | **Occurrence**          | Not repeatable       |
 <br />
 
-|   | **Event place** |
+#### Event place
+|   |  |
 |------|---|
 | **Name of Term**        | lode:atPlace             |
 | **Term URI**            | http://linkedevents.org/ontology/atPlace          |
@@ -445,7 +539,8 @@ Hardcore.                                     |
 | **Occurrence**          | Repeatable       |
 <br />
 
-|   | **Event description** |
+#### Event description
+|   |  |
 |------|---|
 | **Name of Term**        | dc:description            |
 | **Term URI**            | http://purl.org/dc/terms/description          |
@@ -458,7 +553,8 @@ Hardcore.                                     |
 | **Occurrence**          | Repeatable       |
 <br />
 
-|   | **Event time** |
+#### Event time
+|   |  |
 |------|---|
 | **Name of Term**        | lode:atTime            |
 | **Term URI**            | http://linkedevents.org/ontology/atTime          |
