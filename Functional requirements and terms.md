@@ -37,7 +37,7 @@ http://purl.org/ontology/mo/
 
 |   | **Title** |
 |------|---|
-| **Name of Term**        | dc: title                                  |
+| **Name of Term**        | dc:title                                  |
 | **Term URI**            | http://purl.org/dc/terms/title             |
 | **PunkCore Label**      | Title                                      |
 | **Defined by**          | http://dublincore.org/documents/dcmi-terms |
@@ -48,3 +48,18 @@ http://purl.org/ontology/mo/
 | **Refined by**          | Alternative title                          |
 | **Obligation**          | Required                                   |
 | **Occurrence**          | Not repeatable                             |
+
+
+|   | **Alternative Title** |
+|------|---|
+| **Name of Term**        | dc: title                                  |
+| **Term URI**            | http://purl.org/dc/terms/alternative             |
+| **PunkCore Label**      | Alternative title                                      |
+| **Defined by**          | http://dublincore.org/documents/dcmi-terms |
+| **Source Definition**   | An alternative name for the resource.            |
+| **PunkCore Definition** |                                            |
+| **Type of term**        | Element                                    |
+| **Refines**             |    Title                                        |
+| **Refined by**          |                           |
+| **Obligation**          | Optional                                   |
+| **Occurrence**          | Repeatable                             |
