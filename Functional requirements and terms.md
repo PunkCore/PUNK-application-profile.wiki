@@ -35,7 +35,7 @@ Music Ontology (mo)
 
 ## Domain model
 
-![Domain model](https://drive.google.com/file/d/0BzdYUjgkcde_OFZQYUU3bmdyOHM/view?usp=sharing)
+
 
 ## Terms
 
