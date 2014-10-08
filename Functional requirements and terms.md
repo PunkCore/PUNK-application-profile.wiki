@@ -62,8 +62,8 @@ Music Ontology (mo)
 ### Agent
 
 [Group](#group)  
-[Member](#member)
-[Person](#person)
+[Member](#member)  
+[Person](#person)  
 [Organization](#organization)  
 [Name](#name)  
 [Biographical or historical information](#biographical-or-historical-information)  
