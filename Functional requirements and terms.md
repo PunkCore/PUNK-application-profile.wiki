@@ -33,6 +33,10 @@ FOAF Vocabulary specification (foaf)
 Music Ontology (mo)  
 <http://purl.org/ontology/mo/>
 
+## Domain model
+
+![Domain model](https://drive.google.com/file/d/0BzdYUjgkcde_OFZQYUU3bmdyOHM/view?usp=sharing)
+
 ## Terms
 
 ### Resource
