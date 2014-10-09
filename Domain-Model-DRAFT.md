@@ -1,1 +1,0 @@
-[PunkCore Domain Model ](https://docs.google.com/file/d/0BzUgQSge0aIOWlpLaW1rM0Z3bm8/edit)
