@@ -79,6 +79,8 @@ The following is the controlled vocabulary developed for the Genre attribute in 
 
 **Straight Edge**
 
+**Street punk**
+
 **Thrashcore**
 
     UF: Thrash
