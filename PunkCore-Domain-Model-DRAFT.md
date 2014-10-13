@@ -1,1 +1,1 @@
-![PunkCore Domain Model](http://val66.people.uic.edu/PunkCore/revised%20domain%20model.jpg)
+![PunkCore Domain Model](https://github.com/PunkCore/PUNK-application-profile/blob/master/domain%20model.jpg)
