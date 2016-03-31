@@ -66,7 +66,7 @@ The following is the controlled vocabulary developed for the Genre attribute in 
 
     UF: Homocore
 
-**Riot Grrrl**
+**Riot grrrl**
 
 **Reggae**
 
