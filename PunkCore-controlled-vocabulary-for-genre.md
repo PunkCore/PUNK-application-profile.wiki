@@ -98,7 +98,7 @@ The following is the controlled vocabulary developed for the Genre attribute in 
 
     BT: Hardcore
 
-**2 Tone**
+**2 tone**
 
     BT: Ska
 
