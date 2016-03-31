@@ -50,7 +50,7 @@ The following is the controlled vocabulary developed for the Genre attribute in 
 
 **Oi**
 
-**Peace punks**
+**Peace punk**
 
 **Pop punk**
 
