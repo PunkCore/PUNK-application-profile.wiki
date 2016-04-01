@@ -60,6 +60,8 @@ The following is the controlled vocabulary developed for the Genre attribute in 
 
 **Pop punk**
 
+**Post-hardcore**
+
 **Post-punk**
 
 **Proto-punk**
