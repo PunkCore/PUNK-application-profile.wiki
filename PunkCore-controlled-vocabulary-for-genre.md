@@ -70,6 +70,8 @@ The following is the controlled vocabulary developed for the Genre attribute in 
 
     BT: Rockabilly
 
+**Punk blues**
+
 **Queercore**
 
     UF: Homocore
