@@ -9,6 +9,8 @@ The following is the controlled vocabulary developed for the Genre attribute in 
 
 **Alternative rock**
 
+**Anti-folk**
+
 **Anti-racist action** 
 
     UF: Anti-racist skins 
@@ -23,6 +25,8 @@ The following is the controlled vocabulary developed for the Genre attribute in 
 
     UF: Crusties
 
+**Dance punk**
+
 **Dub emo**
 
     See also: Screamo
@@ -34,6 +38,8 @@ The following is the controlled vocabulary developed for the Genre attribute in 
 **Garage punk**
 
 **Grindcore**
+
+**Gypsy punk**
 
 **Hardcore**
 
