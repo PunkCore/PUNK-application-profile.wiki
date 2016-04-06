@@ -27,9 +27,11 @@ The following is the controlled vocabulary developed for the Genre attribute in 
 
 **Dance punk**
 
-**Dub emo**
+**Dub**
 
-    See also: Screamo
+**Emo**
+
+    NT: Screamo
 
 **Electropunk**
 
@@ -43,6 +45,7 @@ The following is the controlled vocabulary developed for the Genre attribute in 
 
 **Hardcore**
 
+    NT: Screamo
     NT: Straight edge
     NT: Thrashcore
 
@@ -83,6 +86,9 @@ The following is the controlled vocabulary developed for the Genre attribute in 
 **Rockabilly**
 
 **Screamo**
+
+    BT: Emo
+    BT: Hardcore
 
 **Ska**
 
