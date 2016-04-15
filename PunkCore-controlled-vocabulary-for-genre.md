@@ -37,7 +37,9 @@ The following is the controlled vocabulary developed for the Genre attribute in 
 
 **Folk punk**
 
-**Garage punk**
+**Garage rock**
+
+    UF: Garage punk
 
 **Grindcore**
 
